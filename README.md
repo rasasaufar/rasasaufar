@@ -1,7 +1,7 @@
 <p align="center">
-  <h1 align="center">Naufal Rasas</h1>
+  <h1 align="center">Rasas Aufar</h1>
   <p align="center">
-    <b>Junior Staff IT Service Solution</b> • <b>Full-Stack Web Developer</b>
+    <b>IT Implementation</b> • <b>IT Infrastructure</b> • <b>IT Technical Support</b>
   </p>
 </p>
 
